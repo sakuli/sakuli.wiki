@@ -37,3 +37,14 @@ Forwarders are located in a monorepo at: https://github.com/sakuli/sakuli-enterp
 1. Verify branch build
 1. On success, push tag (as described by release script)
 1. Once released, merge the release branch to both develop and master and push changes
+
+# Sakuli-OCR
+Sakuli OCR is a separated repo that can be found under : https://github.com/sakuli/sakuli-ocr
+
+## Release
+1. Every release process starts off the latest develop branch.
+1. Run scripts/release.sh script
+1. Follow its instructions
+1. Verify branch build
+1. On success, push tag (as described by release script)
+1. Once released, merge the release branch to both develop and master and push changes
