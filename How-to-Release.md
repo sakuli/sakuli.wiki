@@ -83,3 +83,25 @@ git tag -a vX.X.X -m "Release X.X.X"
 git push --tags
 ```
 4. After publishing the new tag, merge the release branch into develop and master.
+
+# OpenShift S2I Image
+Our S2I image is located at: https://github.com/sakuli/sakuli-openshift-s2i
+
+1. Every release process starts with a release branch based on the latest develop branch:
+```bash
+# On develop branch:
+git checkout -b release/X.X.X # X.X.X has to be replaced with the respective version number according to https://semver.org/
+```
+2. Add release information to CHANGELOG.md if not already done.
+3. Commit and push the changes:
+```bash
+git commit -am "Release X.X.X"
+git push
+```
+4. Push a new git tag.
+```bash
+git tag -a vX.X.X -m "Release X.X.X"
+git push --tags
+```
+5. After publishing the new tag, merge the release branch into develop and master.
+
