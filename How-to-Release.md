@@ -1,4 +1,5 @@
-This section contains docs regarding release processes for each part of Sakuli :
+
+# On develop branch:This section contains docs regarding release processes for each part of Sakuli :
 
 Please release every component, even if no changes have been applied so that all components have the same version at every time.
 
@@ -48,3 +49,38 @@ Sakuli OCR is a separated repo that can be found under : https://github.com/saku
 1. Verify branch build
 1. On success, push tag (as described by release script)
 1. Once released, merge the release branch to both develop and master and push changes
+
+# Docker Image
+
+## sakuli-docker
+Our Docker image is located at: https://github.com/sakuli/sakuli-docker
+
+1. Every release process starts with a release branch based on the latest develop branch.
+```bash
+# On develop branch:
+git checkout -b release/X.X.X # X.X.X has to be replaced with the respective version number according to https://semver.org/
+```
+1. Add release information to CHANGELOG.md if not already done.
+1. Push a new git tag
+```bash
+git tag -a vX.X.X -m "Release X.X.X"
+git push --tags
+```
+1. After publishing the new tag, merge the release branch into develop and master.
+
+## sakuli-docker-remote-win-connection
+Our remote connection Docker image is located at: https://github.com/sakuli/sakuli-docker-remote-win-connection
+This imaged is based on https://github.com/sakuli/sakuli-docker. Therefore it is required to release the base docker container first.
+
+1. Every release process starts with a release branch based on the latest develop branch:
+```bash
+# On develop branch:
+git checkout -b release/X.X.X # X.X.X has to be replaced with the respective version number according to https://semver.org/
+```
+1. Add release information to CHANGELOG.md if not already done.
+1. Push a new git tag
+```bash
+git tag -a vX.X.X -m "Release X.X.X"
+git push --tags
+```
+1. After publishing the new tag, merge the release branch into develop and master
