@@ -50,7 +50,7 @@ Sakuli OCR is a separated repo that can be found under : https://github.com/saku
 1. On success, push tag (as described by release script)
 1. Once released, merge the release branch to both develop and master and push changes
 
-# Docker Image
+# Docker Images
 
 ## sakuli-docker
 Our Docker image is located at: https://github.com/sakuli/sakuli-docker
