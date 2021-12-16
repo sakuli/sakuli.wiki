@@ -60,13 +60,13 @@ Our Docker image is located at: https://github.com/sakuli/sakuli-docker
 # On develop branch:
 git checkout -b release/X.X.X # X.X.X has to be replaced with the respective version number according to https://semver.org/
 ```
-1. Add release information to CHANGELOG.md if not already done.
-1. Push a new git tag
+2. Add release information to CHANGELOG.md if not already done.
+3. Push a new git tag
 ```bash
 git tag -a vX.X.X -m "Release X.X.X"
 git push --tags
 ```
-1. After publishing the new tag, merge the release branch into develop and master.
+4. After publishing the new tag, merge the release branch into develop and master.
 
 ## sakuli-docker-remote-win-connection
 Our remote connection Docker image is located at: https://github.com/sakuli/sakuli-docker-remote-win-connection
@@ -77,10 +77,10 @@ This imaged is based on https://github.com/sakuli/sakuli-docker. Therefore it is
 # On develop branch:
 git checkout -b release/X.X.X # X.X.X has to be replaced with the respective version number according to https://semver.org/
 ```
-1. Add release information to CHANGELOG.md if not already done.
-1. Push a new git tag
+2. Add release information to CHANGELOG.md if not already done.
+3. Push a new git tag
 ```bash
 git tag -a vX.X.X -m "Release X.X.X"
 git push --tags
 ```
-1. After publishing the new tag, merge the release branch into develop and master
+4. After publishing the new tag, merge the release branch into develop and master
